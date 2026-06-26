@@ -20,7 +20,7 @@ The project is implemented in a **Jupyter Notebook**, making the analysis easy t
 
 ### 📊 Top 10 Products by Sales
 
-![Top 10 Products by Sales](Top_10_Products_by_Sales.png)
+![Top 10 Products by Sales](Images/Top_10_Products_by_Sales.png)
 
 ---
 
@@ -47,15 +47,8 @@ The project is implemented in a **Jupyter Notebook**, making the analysis easy t
 ## 📂 Project Structure
 
 ```text
-Retail_Sales_Analysis_Python
-│
-├── Dataset
-│   └── Retail_Sales_Cleaned_Pandas.xlsx
-│
-├── Python Files
-│   ├── Retail_Data_Cleaning_Pandas.py
-│   ├── Retail_Data_Analysis_Pandas.py
-│   └── Retail_Sales_Analysis_Pandas_Matplotlib.ipynb
+
+Retail-Sales-Analysis-Python
 │
 ├── Images
 │   ├── Sales_by_Region.png
@@ -66,8 +59,18 @@ Retail_Sales_Analysis_Python
 │   ├── Profit_by_Product_Category.png
 │   └── Top_10_Products_by_Sales.png
 │
+├── Retail_Sales_Cleaned.xlsx
+│
+├── Retail_Data_Cleaning_Pandas.py
+│
+├── Retail_Data_Analysis_Pandas.py
+│
+├── Retail_Sales_EDA.ipynb
+│
 └── README.md
+
 ```
+
 
 ---
 
